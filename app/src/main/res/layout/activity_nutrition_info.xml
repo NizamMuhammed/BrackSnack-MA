@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/bgMain"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About BrackSnack"
+            android:textSize="24sp"
+            android:layout_margin="16dp"
+            android:layout_centerHorizontal="true"/>
+
+        <ImageView
+            android:id="@+id/imageViewLogo"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:src="@drawable/logobg"
+            android:layout_centerHorizontal="true"
+            android:layout_below="@id/textViewTitle"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/textViewArticlesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Articles"
+            android:textSize="18sp"
+            android:layout_margin="16dp"
+            android:layout_below="@id/imageViewLogo"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewArticles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewArticlesTitle"
+            android:layout_margin="8dp"/>
+        <TextView
+            android:id="@+id/textViewGuidesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guides"
+            android:textSize="18sp"
+            android:layout_margin="16dp"
+            android:layout_below="@id/recyclerViewVideos"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewGuides"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewGuidesTitle"
+            android:layout_margin="8dp"/>
+
+        <TextView
+            android:id="@+id/textViewVideosTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Videos"
+            android:textSize="18sp"
+            android:layout_margin="16dp"
+            android:layout_below="@id/recyclerViewArticles"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewVideos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/textViewVideosTitle"
+            android:layout_margin="8dp"/>
+    </RelativeLayout>
+</layout>
